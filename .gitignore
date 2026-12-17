@@ -1,0 +1,11 @@
+reports/
+private/
+*.html
+*.csv
+*.json
+*.log
+*.pem
+.env
+!sample/Demo.html
+!sample/Recovery.html
+!sample/Devices.csv
